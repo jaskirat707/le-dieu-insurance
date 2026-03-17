@@ -132,10 +132,10 @@ const WhoWeAre = () => {
                 }}
                 className="grid grid-cols-2 gap-x-8 gap-y-8 md:gap-y-12 mt-8 md:mt-12 border-t border-gray-100 pt-8 md:pt-10"
               >
-                <StatItem number="20+" text="Years in Business" />
-                <StatItem number="21+" text="Insurance Partners" />
-                <StatItem number="500+" text="Corporate Clients" />
-                <StatItem number="99%" text="Claims Resolved" />
+                <StatItem number="20+" text="Year of business" />
+                <StatItem number="29+" text="Insurance Partner" />
+                <StatItem number="1000+" text="Corporate Client" />
+                <StatItem number="99%" text="Claim Settlement" />
               </motion.div>
             </motion.div>
           </div>

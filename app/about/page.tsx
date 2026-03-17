@@ -115,9 +115,9 @@ const values = [
 ];
 
 const stats = [
-    { number: "20+", label: "Years of Business" },
-    { number: "29+", label: "Insurance Partners" },
-    { number: "1000+", label: "Corporate Clients" },
+    { number: "20+", label: "Year of business" },
+    { number: "29+", label: "Insurance Partner" },
+    { number: "1000+", label: "Corporate Client" },
     { number: "99%", label: "Claim Settlement" },
 ];
 
