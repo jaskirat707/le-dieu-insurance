@@ -4,28 +4,34 @@ import { StarIcon } from '../../utils/icons';
 
 const testimonials = [
   {
-    name: "James Nolan",
-    role: "Architect Designer",
-    quote: "Working with Le Dieu was seamless from start to finish. The team was professional, knowledgeable, and answered all our questions. Our coverage is performing better than expected, and we're thrilled with the service. Highly recommend!",
-    img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=75&w=200&auto=format&fit=crop"
+    name: "Arjun Mehta",
+    role: "Director of Operations, Zenith Logistics | Mumbai",
+    quote: "The prompt team response from Le Dieu has been a game changer for us. Whenever we need a clarification or an urgent certificate, their team revolves around speed and efficiency. It's refreshing to work with a broker that truly values our time.",
+    img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=200&auto=format&fit=crop"
   },
   {
-    name: "Daniel Reyes",
-    role: "Project Manager",
-    quote: "We were initially nervous about switching, but Le Dieu made the entire process incredibly easy and stress-free. The team was fast, efficient, and very courteous. We're loving the peace of mind.",
-    img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=75&w=200&auto=format&fit=crop"
+    name: "Neha Sharma",
+    role: "CFO, Apex Manufacturing | New Delhi",
+    quote: "Insurance can be complex, but Le Dieu provided unmatched clarity with policy wordings and exclusions. They took the time to explain every detail carefully, ensuring we knew exactly what was covered without any hidden surprises.",
+    img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
   },
   {
-    name: "Liam Turner",
-    role: "Architect Designer",
-    quote: "Le Dieu made getting insured simple, affordable, and truly hassle-free. The process was quick, and their friendly support team guided us through every step. We're already seeing value and love knowing we're confidently protected.",
-    img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=75&w=200&auto=format&fit=crop"
+    name: "Vikram Desai",
+    role: "Managing Director, BuildTech Infra | Pune",
+    quote: "When an unexpected incident struck our site, Le Dieu displayed exceptional claims support. They aggressively fought for our settlement and navigated all surveyor requirements on our behalf. Their dedication during a crisis is unmatched.",
+    img: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=200&auto=format&fit=crop"
   },
   {
-    name: "Sophia Bennett",
-    role: "CEO of ACD Solution",
-    quote: "I did a lot of thorough research before choosing Le Dieu, and I'm very glad I did. Their service was consistently outstanding, and the results truly speak for themselves. Our business is secure, and we feel good about our decision every day.",
-    img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=75&w=200&auto=format&fit=crop"
+    name: "Priya Menon",
+    role: "Head of HR, Synapse Solutions | Bengaluru",
+    quote: "Managing employee benefit portfolios is tough, but Le Dieu makes it entirely stress-free. We always receive timely updates regarding renewals, claim statuses, and market trends. Their proactive communication is flawless.",
+    img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+  },
+  {
+    name: "Rajiv Khurana",
+    role: "CEO, Stellar Retail Group | Chandigarh",
+    quote: "What impressed me most about Le Dieu is their highly empathetic approach. They don't just sell policies; they genuinely care about protecting our business. They listened strictly to our fears and designed a safety net tailored for us.",
+    img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop"
   }
 ];
 
