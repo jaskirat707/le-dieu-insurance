@@ -39,10 +39,10 @@ const offices = [
     {
         city: "New Delhi",
         label: "Strategic Office",
-        address: "522, 523A, Somdutt Towers-II, Bhikaji Cama Place, RK Puram, New Delhi",
+        address: "522, 523 A, Somdatt Chamber II, Bikaji cama place New delhi - 110066",
         phone: "011-41038988",
         email: "delhi@ledieuinsurance.com",
-        mapQuery: "Somdutt+Towers+Bhikaji+Cama+Place+New+Delhi",
+        mapQuery: "Somdatt+Chamber+II+Bikaji+Cama+Place+New+Delhi",
         hours: "Mon – Fri, 10:00 AM – 6:00 PM",
     },
 ];
