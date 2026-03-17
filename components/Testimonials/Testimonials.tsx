@@ -7,7 +7,7 @@ const testimonials = [
     name: "Arjun Mehta",
     role: "Director of Operations, Zenith Logistics | Mumbai",
     quote: "The prompt team response from Le Dieu has been a game changer for us. Whenever we need a clarification or an urgent certificate, their team revolves around speed and efficiency. It's refreshing to work with a broker that truly values our time.",
-    img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=200&auto=format&fit=crop"
+    img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=200&auto=format&fit=crop"
   },
   {
     name: "Neha Sharma",
@@ -19,7 +19,7 @@ const testimonials = [
     name: "Vikram Desai",
     role: "Managing Director, BuildTech Infra | Pune",
     quote: "When an unexpected incident struck our site, Le Dieu displayed exceptional claims support. They aggressively fought for our settlement and navigated all surveyor requirements on our behalf. Their dedication during a crisis is unmatched.",
-    img: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=200&auto=format&fit=crop"
+    img: "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=200&auto=format&fit=crop"
   },
   {
     name: "Priya Menon",
@@ -31,7 +31,7 @@ const testimonials = [
     name: "Rajiv Khurana",
     role: "CEO, Stellar Retail Group | Chandigarh",
     quote: "What impressed me most about Le Dieu is their highly empathetic approach. They don't just sell policies; they genuinely care about protecting our business. They listened strictly to our fears and designed a safety net tailored for us.",
-    img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop"
+    img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
   }
 ];
 
