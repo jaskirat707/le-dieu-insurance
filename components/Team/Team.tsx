@@ -8,21 +8,21 @@ const teamMembers: TeamMember[] = [
     id: 1,
     name: "Amit Ruppal",
     role: "CEO & Director",
-    image: "/images/Amit Rupal.jpeg",
+    image: "/images/Amit Rupal (1)_page-0001.jpg",
     bio: "Visionary Leader with Trusted Expertise"
   },
   {
     id: 2,
     name: "Deepak Simhal",
     role: "Director",
-    image: "/images/Deepak Simhal.jpeg",
+    image: "/images/Deepak Simhal_page-0001.jpg",
     bio: "Guiding Growth with Experience & Vision"
   },
   {
     id: 3,
     name: "Shruti Simhal",
     role: "Director",
-    image: "/images/Shruti Simhal.jpeg",
+    image: "/images/Shruti Simhal_page-0001.jpg",
     bio: "Driving Excellence with Insight and Dedication."
   }
 ];
