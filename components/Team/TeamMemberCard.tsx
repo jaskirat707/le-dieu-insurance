@@ -33,7 +33,7 @@ const TeamMemberCard: React.FC<TeamMemberCardProps> = ({ member, index }) => {
         />
 
         {/* Gradient overlay — only bottom portion */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent transition-opacity duration-700 opacity-70 lg:opacity-50 lg:group-hover:opacity-70"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/5 transition-opacity duration-700 opacity-90 group-hover:opacity-100"></div>
 
         {/* Bottom info — compact, no glass card */}
         <div className="absolute inset-x-0 bottom-0 p-6 md:p-8 transition-transform duration-700 transform translate-y-0 lg:translate-y-2 lg:group-hover:translate-y-0">
