@@ -6,31 +6,24 @@ import TeamMemberCard, { TeamMember } from './TeamMemberCard';
 const teamMembers: TeamMember[] = [
   {
     id: 1,
-    name: "Dharampal Rupal",
-    role: "Chairman",
-    image: "/images/team-chairman.png",
-    bio: "Founding visionary driving the strategic direction and excellence of Le Dieu Insurance Brokers."
+    name: "Amit Ruppal",
+    role: "CEO & Director",
+    image: "/images/Amit Rupal.jpeg",
+    bio: "Visionary Leader with Trusted Expertise"
   },
   {
     id: 2,
-    name: "Ashar Husain",
-    role: "Vice President",
-    image: "/images/team-vp.png",
-    bio: "Expert risk consultant leading the PAN India brokerage operations and specialized engineering audits."
+    name: "Deepak Simhal",
+    role: "Director",
+    image: "/images/Deepak Simhal.jpeg",
+    bio: "Guiding Growth with Experience & Vision"
   },
   {
     id: 3,
-    name: "Deepak Simhal",
-    role: "Managing Partner",
-    image: "/images/team-mp.png",
-    bio: "Focused on client-centric policy placement and navigating complex risk portfolios for industrial giants."
-  },
-  {
-    id: 4,
     name: "Shruti Simhal",
-    role: "Strategic Partner",
-    image: "/images/team-sp.png",
-    bio: "Dedicated to building lasting relationships and delivering value-based insurance solutions across India."
+    role: "Director",
+    image: "/images/Shruti Simhal.jpeg",
+    bio: "Driving Excellence with Insight and Dedication."
   }
 ];
 
@@ -97,7 +90,7 @@ const Team = () => {
           variants={{
             visible: { transition: { staggerChildren: 0.12, delayChildren: 0.2 } }
           }}
-          className="grid md:grid-cols-2 lg:grid-cols-4 gap-8"
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           {teamMembers.map((member, index) => (
             <TeamMemberCard key={member.id} member={member} index={index} />

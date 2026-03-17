@@ -115,10 +115,10 @@ const values = [
 ];
 
 const stats = [
-    { number: "20+", label: "Years of Excellence" },
-    { number: "10k+", label: "Clients Protected" },
-    { number: "21+", label: "Insurer Partners" },
-    { number: "₹500Cr+", label: "Claims Settled" },
+    { number: "20+", label: "Years of Business" },
+    { number: "29+", label: "Insurance Partners" },
+    { number: "1000+", label: "Corporate Clients" },
+    { number: "99%", label: "Claim Settlement" },
 ];
 
 export default function AboutPage() {
