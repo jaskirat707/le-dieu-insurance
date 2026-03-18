@@ -4,34 +4,29 @@ import { StarIcon } from '../../utils/icons';
 
 const testimonials = [
   {
-    name: "Arjun Mehta",
-    role: "Director of Operations, Zenith Logistics | Mumbai",
-    quote: "The prompt team response from Le Dieu has been a game changer for us. Whenever we need a clarification or an urgent certificate, their team revolves around speed and efficiency. It's refreshing to work with a broker that truly values our time.",
-    img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=200&auto=format&fit=crop"
+    name: "Major Solar EPC Contractor",
+    role: "Prompt Team Response & Technical Depth",
+    quote: "In the fast-evolving solar EPC space, technical delays can be incredibly costly. Their team’s response time is exceptional; they provide deep technical insights that go far beyond standard service. It’s refreshing to work with a partner that understands the nuances of solar infrastructure and treats every query with the urgency our projects demand."
   },
   {
-    name: "Neha Sharma",
-    role: "CFO, Apex Manufacturing | New Delhi",
-    quote: "Insurance can be complex, but Le Dieu provided unmatched clarity with policy wordings and exclusions. They took the time to explain every detail carefully, ensuring we knew exactly what was covered without any hidden surprises.",
-    img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
+    name: "Major Road Contractor",
+    role: "Focus Strengths: Claims Support & Operational Empathy",
+    quote: "Road construction involves high-stakes risks and unpredictable environments. When we faced a significant asset claim, the team’s empathetic approach made all the difference. They recognized the pressure on our timelines and handled the entire claims process with a proactive mindset, allowing us to stay focused on the project while they secured our interests."
   },
   {
-    name: "Vikram Desai",
-    role: "Managing Director, BuildTech Infra | Pune",
-    quote: "When an unexpected incident struck our site, Le Dieu displayed exceptional claims support. They aggressively fought for our settlement and navigated all surveyor requirements on our behalf. Their dedication during a crisis is unmatched.",
-    img: "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=200&auto=format&fit=crop"
+    name: "Major Transmission Line Contractor",
+    role: "Focus Strength: Clarity with Policy Wordings & Exclusions",
+    quote: "Transparency is everything when you are dealing with transmission line projects across difficult terrains. This team excels at providing absolute clarity on policy wordings. They walked us through every clause, ensuring we understood the inclusions and exclusions without any 'fine print' surprises. This level of transparency is vital for our risk management strategy."
   },
   {
-    name: "Priya Menon",
-    role: "Head of HR, Synapse Solutions | Bengaluru",
-    quote: "Managing employee benefit portfolios is tough, but Le Dieu makes it entirely stress-free. We always receive timely updates regarding renewals, claim statuses, and market trends. Their proactive communication is flawless.",
-    img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop"
+    name: "Hydro Power Contractor",
+    role: "Focus Strength: Timely Updates & Communication Consistency",
+    quote: "Hydro projects are long-term commitments with many moving parts. What stands out most is their consistency. We never have to chase them for information; their timely updates keep our project leads informed at every stage. This streamlined communication is exactly what a major contractor needs to maintain smooth operations over several years."
   },
   {
-    name: "Rajiv Khurana",
-    role: "CEO, Stellar Retail Group | Chandigarh",
-    quote: "What impressed me most about Le Dieu is their highly empathetic approach. They don't just sell policies; they genuinely care about protecting our business. They listened strictly to our fears and designed a safety net tailored for us.",
-    img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+    name: "Industrial Contractor",
+    role: "Focus Strength: Formidable Claims Advocacy",
+    quote: "During a complex industrial equipment failure, their claims support was truly top-tier. They don't just act as a middleman; they act as a true advocate. They translated our technical losses into a robust claim submission that reflected the true intent of our policy. Their persistence and expertise resulted in a resolution that exceeded our expectations."
   }
 ];
 
@@ -39,15 +34,13 @@ interface TestimonialCardProps {
   name: string;
   role: string;
   quote: string;
-  img: string;
 }
 
-const TestimonialCard: React.FC<TestimonialCardProps> = ({ name, role, quote, img }) => (
+const TestimonialCard: React.FC<TestimonialCardProps> = ({ name, role, quote }) => (
   <div
     className="w-[85vw] md:w-[500px] flex-shrink-0 bg-white p-6 md:p-8 mx-4 border border-gray-200 rounded-xl hover:shadow-lg transition-all duration-300"
   >
     <div className="flex items-center gap-4 mb-6">
-      <img src={img} alt={name} className="w-14 h-14 rounded-full object-cover" />
       <div>
         <h4 className="text-xl font-bold text-gray-900 leading-tight">{name}</h4>
         <p className="text-sm text-gray-500 font-medium">{role}</p>
