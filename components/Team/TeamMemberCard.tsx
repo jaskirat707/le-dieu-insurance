@@ -8,6 +8,7 @@ export interface TeamMember {
   role: string;
   image: string;
   bio: string;
+  linkedin?: string;
 }
 
 interface TeamMemberCardProps {
@@ -43,7 +44,12 @@ const TeamMemberCard: React.FC<TeamMemberCardProps> = ({ member, index }) => {
               <h3 className="text-2xl font-bold text-white tracking-tight leading-tight mb-1">{member.name}</h3>
               <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white">{member.role}</p>
             </div>
-            <a href="#" className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center bg-white/10 hover:bg-accent transition-colors duration-300 flex-shrink-0 mb-1">
+            <a 
+              href={member.linkedin || "#"} 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center bg-white/10 hover:bg-accent transition-colors duration-300 flex-shrink-0 mb-1"
+            >
               <LinkedinIcon className="w-3.5 h-3.5 text-white" />
             </a>
           </div>

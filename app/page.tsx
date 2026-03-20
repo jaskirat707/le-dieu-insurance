@@ -8,6 +8,7 @@ import WhoWeAre from '@/components/WhoWeAre/WhoWeAre';
 import Services from '@/components/Services/Services';
 import WhyChooseUs from '@/components/WhyChooseUs/WhyChooseUs';
 import Team from '@/components/Team/Team';
+import VideoSection from '@/components/VideoSection/VideoSection';
 import Testimonials from '@/components/Testimonials/Testimonials';
 import CTA from '@/components/CTA/CTA';
 import Footer from '@/components/Footer/Footer';
@@ -28,6 +29,7 @@ export default function Home() {
             <WhoWeAre />
             <WhyChooseUs />
             <Services />
+            <VideoSection />
             <Team />
             <Testimonials />
             <CTA />

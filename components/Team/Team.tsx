@@ -6,17 +6,19 @@ import TeamMemberCard, { TeamMember } from './TeamMemberCard';
 const teamMembers: TeamMember[] = [
   {
     id: 1,
-    name: "Amit Ruppal",
+    name: "Amit Rupal",
     role: "CEO & Director",
     image: "/images/amit rupal.jpeg",
-    bio: "Visionary Leader with Trusted Expertise"
+    bio: "Visionary Leader with Trusted Expertise",
+    linkedin: "https://www.linkedin.com/in/amit-rupal-78865b51/"
   },
   {
     id: 2,
     name: "Deepak Simhal",
     role: "Director",
     image: "/images/deepak Simhal.jpeg",
-    bio: "Guiding Growth with Experience & Vision"
+    bio: "Guiding Growth with Experience & Vision",
+    linkedin: "https://www.linkedin.com/in/deepak-simhal-a0924058/"
   },
   {
     id: 3,
