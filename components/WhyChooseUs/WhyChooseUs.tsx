@@ -68,6 +68,9 @@ const FeatureCard = ({ icon, title, desc, index }: { icon: React.ReactNode, titl
 
 const WhyChooseUs = () => {
    const containerRef = useRef(null);
+   const [isPlaying, setIsPlaying] = React.useState(true);
+   const videoRef = useRef<HTMLVideoElement>(null);
+
    const { scrollYProgress } = useScroll({
       target: containerRef,
       offset: ["start end", "end start"]
@@ -76,6 +79,17 @@ const WhyChooseUs = () => {
    const imageScale = useTransform(scrollYProgress, [0, 1], [1.1, 1]);
    const bgY = useTransform(scrollYProgress, [0, 1], ["-10%", "10%"]);
 
+   const togglePlay = () => {
+      if (videoRef.current) {
+         if (isPlaying) {
+            videoRef.current.pause();
+         } else {
+            videoRef.current.play();
+         }
+         setIsPlaying(!isPlaying);
+      }
+   };
+   
    const features = [
       {
          icon: <CompassIcon />,
@@ -179,6 +193,7 @@ const WhyChooseUs = () => {
                <motion.div style={{ scale: imageScale }} className="w-full h-full">
                   <div className="absolute inset-0 bg-primary/40 group-hover:bg-primary/30 transition-colors duration-1000 z-10"></div>
                   <video
+                     ref={videoRef}
                      autoPlay muted loop playsInline
                      className="w-full h-full object-cover"
                   >
@@ -189,10 +204,18 @@ const WhyChooseUs = () => {
                <div className="absolute inset-0 z-20 p-6 md:p-20 flex flex-col justify-end">
                   <div className="max-w-2xl">
                      <motion.div
+                        onClick={togglePlay}
                         whileHover={{ scale: 1.05 }}
                         className="w-12 h-12 md:w-16 md:h-16 bg-primary text-white rounded-full flex items-center justify-center mb-0 cursor-pointer shadow-xl shadow-primary/20"
                      >
-                        <PlayIcon className="w-5 h-5 text-white ml-1" />
+                        {isPlaying ? (
+                           <div className="flex gap-1.5">
+                              <div className="w-1 h-4 md:w-1.5 md:h-5 bg-white rounded-full"></div>
+                              <div className="w-1 h-4 md:w-1.5 md:h-5 bg-white rounded-full"></div>
+                           </div>
+                        ) : (
+                           <PlayIcon className="w-5 h-5 text-white ml-1" />
+                        )}
                      </motion.div>
                   </div>
                </div>
