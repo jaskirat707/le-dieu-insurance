@@ -181,9 +181,8 @@ const WhyChooseUs = () => {
                   <video
                      autoPlay muted loop playsInline
                      className="w-full h-full object-cover"
-                     poster="/images/hero-fallback.jpg"
                   >
-                     <source src="https://cdn.prod.website-files.com/68eb347fff39988d379df7a3%2F68ecdf06ddadf85c68612bd0_asuric-video%20%282%29-transcode.mp4" type="video/mp4" />
+                     <source src="/images/GettyImages-1365449405 - Copy.mp4" type="video/mp4" />
                   </video>
                </motion.div>
 
@@ -191,16 +190,10 @@ const WhyChooseUs = () => {
                   <div className="max-w-2xl">
                      <motion.div
                         whileHover={{ scale: 1.05 }}
-                        className="w-12 h-12 md:w-16 md:h-16 bg-primary text-white rounded-full flex items-center justify-center mb-6 md:mb-10 cursor-pointer shadow-xl shadow-primary/20"
+                        className="w-12 h-12 md:w-16 md:h-16 bg-primary text-white rounded-full flex items-center justify-center mb-0 cursor-pointer shadow-xl shadow-primary/20"
                      >
                         <PlayIcon className="w-5 h-5 text-white ml-1" />
                      </motion.div>
-                     <h3 className="text-xl md:text-5xl font-bold text-white tracking-tight mb-3 md:mb-6 leading-tight">
-                        Watch the <span className="text-gray-100 underline decoration-1 underline-offset-8">Standard</span> in action
-                     </h3>
-                     <p className="text-white/70 font-medium max-w-sm text-sm md:text-base">
-                        A short film on how we provide the certainty required to live and lead fearlessly.
-                     </p>
                   </div>
                </div>
             </motion.div>
