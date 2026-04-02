@@ -33,7 +33,7 @@ const offices = [
         address: "B-84, Sec-B, Shahpura, Near Lifeline Hospital, Bhopal - 462016",
         phone: "+91 0755-4294493",
         email: "info@ledieuinsurance.com",
-        mapQuery: "B-84+Sec-B+Shahpura+Bhopal+462016",
+        mapQuery: "B-84+Sec-B+Shahpura+Near+Lifeline+Hospital+Bhopal+462016",
         hours: "Mon – Sat, 9:30 AM – 6:30 PM",
     },
     {
