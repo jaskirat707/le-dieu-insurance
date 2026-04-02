@@ -3,7 +3,6 @@
 import React from 'react';
 import NavBar from '@/components/NavBar/NavBar';
 import Hero from '@/components/Hero/Hero';
-import BrandLogos from '@/components/BrandLogos/BrandLogos';
 import WhoWeAre from '@/components/WhoWeAre/WhoWeAre';
 import Services from '@/components/Services/Services';
 import WhyChooseUs from '@/components/WhyChooseUs/WhyChooseUs';
@@ -24,7 +23,6 @@ export default function Home() {
           <ScrollProgress />
           <main>
             <Hero />
-            <BrandLogos />
             <WhoWeAre />
             <WhyChooseUs />
             <Services />

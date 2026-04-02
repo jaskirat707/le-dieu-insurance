@@ -8,7 +8,7 @@ const teamMembers: TeamMember[] = [
     id: 1,
     name: "Amit Rupal",
     role: "CEO & Director",
-    image: "/images/amit rupal.jpeg",
+    image: "/images/WhatsApp Image 2026-04-01 at 18.23.15.jpeg",
     bio: "Visionary Leader with Trusted Expertise",
     linkedin: "https://www.linkedin.com/in/amit-rupal-78865b51/"
   },
