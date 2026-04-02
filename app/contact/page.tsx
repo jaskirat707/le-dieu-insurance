@@ -32,7 +32,7 @@ const offices = [
         label: "Headquarters",
         address: "B-84, Sec-B, Shahpura, Near Lifeline Hospital, Bhopal - 462016",
         phone: "+91 0755-4294493",
-        email: "bhopal@ledieuinsurance.com",
+        email: "info@ledieuinsurance.com",
         mapQuery: "B-84+Sec-B+Shahpura+Bhopal+462016",
         hours: "Mon – Sat, 9:30 AM – 6:30 PM",
     },
@@ -41,7 +41,7 @@ const offices = [
         label: "Strategic Office",
         address: "522, 523 A, Somdatt Chamber II, Bikaji cama place New delhi - 110066",
         phone: "011-41038988",
-        email: "delhi@ledieuinsurance.com",
+        email: "info@ledieuinsurance.com",
         mapQuery: "Somdatt+Chamber+II+Bikaji+Cama+Place+New+Delhi",
         hours: "Mon – Fri, 10:00 AM – 6:00 PM",
     },
@@ -110,7 +110,7 @@ function OfficeCard({ office, index }: { office: typeof offices[0]; index: numbe
                     <span className="text-gray-200">|</span>
                     <a href={`mailto:${office.email}`} className="flex items-center gap-2 text-sm text-primary font-medium hover:text-accent transition-colors">
                         <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
-                        Email
+                        {office.email}
                     </a>
                 </div>
             </div>
@@ -395,7 +395,7 @@ export default function ContactPage() {
                     <section className="relative">
                         <div className="h-[400px] md:h-[500px] w-full relative group">
                             <iframe
-                                src="https://www.google.com/maps?q=Le+Dieu+Insurance+Brokers+Bhopal&output=embed&z=5"
+                                src="https://www.google.com/maps?q=B-84,+Sec-B,+Shahpura,+Near+Lifeline+Hospital,+Bhopal+-+462016&output=embed&z=17"
                                 className="w-full h-full border-0 grayscale-[0.3] contrast-[1.05] group-hover:grayscale-0 transition-all duration-700"
                                 loading="lazy"
                                 referrerPolicy="no-referrer-when-downgrade"
