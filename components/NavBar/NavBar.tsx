@@ -96,7 +96,7 @@ const NavBar = () => {
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
-          className="hidden lg:flex items-center gap-8"
+          className="hidden md:flex items-center gap-8"
         >
           <a
             href="/contact"
@@ -159,21 +159,7 @@ const NavBar = () => {
                 ))}
               </div>
 
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.6, duration: 0.5 }}
-                className="mt-12"
-              >
-                <a
-                  href="/contact"
-                  className="block w-full py-5 bg-primary text-white rounded-2xl font-bold text-center text-sm uppercase tracking-widest shadow-xl shadow-primary/10 active:scale-95 transition-transform"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  Connect With Us
-                </a>
 
-              </motion.div>
             </div>
           </motion.div>
         )}

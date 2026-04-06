@@ -127,7 +127,7 @@ const Footer = () => {
             <div className="w-full h-px bg-white/15 my-6 sm:my-8" />
 
             <div className="flex flex-col items-center justify-center text-white/40 text-[10px] sm:text-[11px] uppercase tracking-widest gap-2 relative z-10 font-bold text-center">
-               <div>Copyright © 2027 Le Dieu Insurance All Right Reserved</div>
+               <div>Copyright © 2026 Le Dieu Insurance All Right Reserved</div>
                <div>
                   Designed by <a href="https://brandingyou.co.in/" target="_blank" rel="noopener noreferrer" className="text-white transition-colors">Branding You</a>
                </div>
