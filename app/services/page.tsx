@@ -159,7 +159,7 @@ export default function ServicesPage() {
                                 </motion.h2>
                             </div>
                         </div>
-                        <div className="flex flex-col w-full mb-12">
+                        <div className="container mx-auto px-6 md:px-12 flex flex-col w-full mb-12">
                             {coreServices.map((service, i) => (
                                 <Card key={i} index={i} card={service} />
                             ))}
