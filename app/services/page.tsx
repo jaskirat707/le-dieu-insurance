@@ -86,42 +86,36 @@ const coreServices = [
 ];
 
 const Card = ({ card, index }: any) => {
+    const isEven = index % 2 === 0;
+
     return (
-        <div className={`relative w-[92vw] md:w-[1200px] h-[65vh] md:h-[580px] rounded-2xl overflow-hidden bg-[#1a1a1a] shadow-md`}>
-                {/* Full background image */}
-                <div className="absolute inset-0 z-0">
-                    <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center" />
-                    <div className="absolute inset-0 bg-[#1a1a1a]/75" />
-                    <div className="absolute inset-0 bg-gradient-to-r from-[#1a1a1a]/95 via-[#1a1a1a]/85 to-transparent" />
+        <div className={`flex flex-col ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-10 lg:gap-20 w-full max-w-7xl mx-auto py-12 lg:py-20 border-b border-gray-200 last:border-0`}>
+            {/* Image section */}
+            <div className="w-full lg:w-1/2 rounded-[2rem] overflow-hidden aspect-video lg:aspect-[4/3] bg-gray-100 shadow-sm relative">
+                <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center" />
+            </div>
+
+            {/* Text section */}
+            <div className="w-full lg:w-1/2 flex flex-col justify-center text-left">
+                <div className="mb-4">
+                    <span className="text-accent text-sm font-bold uppercase tracking-[0.2em]">{card.subtitle}</span>
                 </div>
-
-                {/* Content layout */}
-                <div className="relative z-10 h-full flex flex-col md:flex-row">
-                    {/* Left — Content */}
-                    <div className="w-full md:w-[60%] h-[60%] md:h-full flex flex-col justify-between p-5 md:p-10 lg:p-12">
-                        <div className="flex flex-col h-full justify-center">
-                            <div className="flex items-center gap-3 mb-2 md:mb-6">
-                                <span className="text-accent text-sm font-extrabold uppercase tracking-[0.3em]">{card.subtitle}</span>
-                            </div>
-                            <h2 className="text-2xl sm:text-3xl md:text-[2.5rem] font-bold text-white leading-[1.1] tracking-tight mb-2 md:mb-8">
-                                {card.title}
-                            </h2>
-                            <p className="text-white/80 text-sm md:text-xl leading-relaxed font-medium max-w-2xl">
-                                {card.description}
-                            </p>
+                <h2 className="text-3xl md:text-5xl font-bold text-primary mb-6 leading-tight tracking-tight">
+                    {card.title}
+                </h2>
+                <p className="text-gray-600 text-base md:text-lg leading-relaxed font-medium mb-10 max-w-xl">
+                    {card.description}
+                </p>
+                <div className="flex flex-wrap gap-x-6 gap-y-4">
+                    {card.features.map((feature: string, i: number) => (
+                        <div key={i} className="flex items-center gap-2.5">
+                            <div className="w-2 h-2 rounded-full bg-accent" />
+                            <span className="text-sm font-semibold text-primary">{feature}</span>
                         </div>
-                    </div>
-
-                    {/* Right — Visual */}
-                    <div className="w-full md:w-[40%] h-[40%] md:h-full relative overflow-hidden">
-                        <div className="absolute inset-0">
-                            <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center" />
-                            <div className="absolute inset-0 bg-gradient-to-r from-[#1a1a1a] via-[#1a1a1a]/40 to-transparent" />
-                            <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a1a]/50 via-transparent to-[#1a1a1a]/20" />
-                        </div>
-                    </div>
+                    ))}
                 </div>
             </div>
+        </div>
     )
 }
 
@@ -165,7 +159,7 @@ export default function ServicesPage() {
                                 </motion.h2>
                             </div>
                         </div>
-                        <div className="flex flex-col items-center gap-10 md:gap-16 w-full mb-12">
+                        <div className="flex flex-col w-full mb-12">
                             {coreServices.map((service, i) => (
                                 <Card key={i} index={i} card={service} />
                             ))}
