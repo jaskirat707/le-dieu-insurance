@@ -87,17 +87,10 @@ const coreServices = [
 
 const Card = ({ card, index }: any) => {
     return (
-        <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className={`relative w-[92vw] md:w-[1200px] h-[65vh] md:h-[580px] rounded-2xl overflow-hidden bg-[#1a1a1a] group/card transition-all duration-700 shadow-md`}
-        >
-
+        <div className={`relative w-[92vw] md:w-[1200px] h-[65vh] md:h-[580px] rounded-2xl overflow-hidden bg-[#1a1a1a] shadow-md`}>
                 {/* Full background image */}
                 <div className="absolute inset-0 z-0">
-                    <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center transition-transform duration-[2s] ease-out group-hover/card:scale-105" />
+                    <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center" />
                     <div className="absolute inset-0 bg-[#1a1a1a]/75" />
                     <div className="absolute inset-0 bg-gradient-to-r from-[#1a1a1a]/95 via-[#1a1a1a]/85 to-transparent" />
                 </div>
@@ -122,13 +115,13 @@ const Card = ({ card, index }: any) => {
                     {/* Right — Visual */}
                     <div className="w-full md:w-[40%] h-[40%] md:h-full relative overflow-hidden">
                         <div className="absolute inset-0">
-                            <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center transition-transform duration-[2s] ease-out group-hover/card:scale-105" />
+                            <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center" />
                             <div className="absolute inset-0 bg-gradient-to-r from-[#1a1a1a] via-[#1a1a1a]/40 to-transparent" />
                             <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a1a]/50 via-transparent to-[#1a1a1a]/20" />
                         </div>
                     </div>
                 </div>
-            </motion.div>
+            </div>
     )
 }
 
@@ -148,7 +141,7 @@ export default function ServicesPage() {
                     />
 
                     {/* Services Cards Section */}
-                    <div className="relative pb-16 md:pb-32 bg-gray-50/50">
+                    <div className="relative pb-8 bg-gray-50/50">
                         <div className="container mx-auto px-6 md:px-12 pt-16 md:pt-24 pb-12 text-center flex flex-col items-center">
                             <motion.div
                                 initial={{ opacity: 0, y: 10 }}
@@ -172,7 +165,7 @@ export default function ServicesPage() {
                                 </motion.h2>
                             </div>
                         </div>
-                        <div className="flex flex-col items-center gap-10 md:gap-16 w-full pb-8">
+                        <div className="flex flex-col items-center gap-10 md:gap-16 w-full mb-12">
                             {coreServices.map((service, i) => (
                                 <Card key={i} index={i} card={service} />
                             ))}
@@ -180,7 +173,7 @@ export default function ServicesPage() {
                     </div>
 
                     {/* How We Work */}
-                    <section className="py-24 md:py-32 bg-white relative overflow-hidden">
+                    <section className="py-12 md:py-16 bg-white relative overflow-hidden">
                         <div className="container mx-auto px-6 md:px-12 relative z-10">
 
                             <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-16 md:mb-24 gap-8">
