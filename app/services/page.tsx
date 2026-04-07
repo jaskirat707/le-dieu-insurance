@@ -85,8 +85,7 @@ const coreServices = [
     },
 ];
 
-const Card = ({ card, index, range, targetScale, progress }: any) => {
-    const scale = useTransform(progress, range, [1, targetScale]);
+const Card = ({ card, index }: any) => {
     const mouseX = useMotionValue(0);
     const mouseY = useMotionValue(0);
 
@@ -97,12 +96,14 @@ const Card = ({ card, index, range, targetScale, progress }: any) => {
     }
 
     return (
-        <div className="h-[85vh] md:h-screen flex items-center justify-center sticky top-0">
-            <motion.div
-                style={{ scale, top: `calc(-5vh)` }}
-                onMouseMove={handleMouseMove}
-                className={`relative w-[92vw] md:w-[1200px] ${index === coreServices.length - 1 ? 'h-[72vh]' : 'h-[65vh]'} md:h-[580px] rounded-2xl overflow-hidden transform-gpu origin-top bg-[#1a1a1a] group/card transition-all duration-700 shadow-[0_1px_3px_rgba(0,0,0,0.1),0_20px_60px_rgba(0,0,0,0.12)] hover:shadow-[0_1px_3px_rgba(0,0,0,0.1),0_30px_80px_rgba(0,0,0,0.18)]`}
-            >
+        <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            onMouseMove={handleMouseMove}
+            className={`relative w-[92vw] md:w-[1200px] h-[65vh] md:h-[580px] rounded-2xl overflow-hidden bg-[#1a1a1a] group/card transition-all duration-700 shadow-[0_1px_3px_rgba(0,0,0,0.1),0_20px_60px_rgba(0,0,0,0.12)] hover:shadow-[0_1px_3px_rgba(0,0,0,0.1),0_30px_80px_rgba(0,0,0,0.18)]`}
+        >
                 {/* Cursor glow */}
                 <motion.div
                     className="pointer-events-none absolute inset-0 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 z-30"
@@ -145,17 +146,10 @@ const Card = ({ card, index, range, targetScale, progress }: any) => {
                     </div>
                 </div>
             </motion.div>
-        </div>
     )
 }
 
 export default function ServicesPage() {
-    const containerRef = useRef(null);
-    const { scrollYProgress } = useScroll({
-        target: containerRef,
-        offset: ['start start', 'end end']
-    });
-
     return (
         <SmoothScroll>
             <NavBar />
@@ -170,9 +164,9 @@ export default function ServicesPage() {
                         backgroundImage="/images/service-risk-new.jpg"
                     />
 
-                    {/* Stacking Cards Section */}
-                    <div ref={containerRef} className="relative">
-                        <div className="container mx-auto px-6 md:px-12 pt-16 md:pt-24 pb-0 text-center flex flex-col items-center">
+                    {/* Services Cards Section */}
+                    <div className="relative pb-16 md:pb-32 bg-gray-50/50">
+                        <div className="container mx-auto px-6 md:px-12 pt-16 md:pt-24 pb-12 text-center flex flex-col items-center">
                             <motion.div
                                 initial={{ opacity: 0, y: 10 }}
                                 whileInView={{ opacity: 1, y: 0 }}
@@ -195,10 +189,11 @@ export default function ServicesPage() {
                                 </motion.h2>
                             </div>
                         </div>
-                        {coreServices.map((service, i) => {
-                            const targetScale = 1 - ((coreServices.length - i) * 0.03);
-                            return <Card key={i} index={i} card={service} range={[i * (1 / coreServices.length), 1]} targetScale={targetScale} progress={scrollYProgress} />
-                        })}
+                        <div className="flex flex-col items-center gap-10 md:gap-16 w-full pb-8">
+                            {coreServices.map((service, i) => (
+                                <Card key={i} index={i} card={service} />
+                            ))}
+                        </div>
                     </div>
 
                     {/* How We Work */}
