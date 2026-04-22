@@ -1,6 +1,7 @@
 import React, { useRef } from 'react';
 import { ArrowIcon } from '../../utils/icons';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import Link from 'next/link';
 
 const StatItem = ({ number, text }: { number: string; text: string }) => (
   <div className="flex flex-col gap-2">
@@ -74,7 +75,7 @@ const WhoWeAre = () => {
             >
               <motion.div style={{ scale: imageScale }} className="w-full h-full">
                 <img
-                  src="/images/strength-people-hands-success-meeting.jpg"
+                  src="/images/Aboutus.jpeg"
                   alt="Multi-generational family portrait - Le Dieu Insurance Protection"
                   className="w-full h-full object-cover object-center"
                 />
@@ -114,16 +115,16 @@ const WhoWeAre = () => {
                 transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] as any }}
                 className="text-gray-500 leading-relaxed text-sm font-medium mb-8 md:mb-12"
               >
-                Licensed by the IRDA, we combine deep market knowledge with a client-centric approach. Our team of skilled surveyors and insurance professionals ensures your coverage is optimized for protection, ensuring you get the indemnification you deserve—not just what suits the insurers.
+                Licensed by the IRDAI, we combine deep market knowledge with a client-centric approach. Our team of skilled surveyors and insurance professionals ensures your coverage is optimized for protection, ensuring you get the indemnification you deserve—not just what suits the insurers.
               </motion.p>
 
               <motion.div variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>
-                <a href="/services" className="group inline-flex items-center gap-4 text-primary font-semibold text-lg">
+                <Link href="/services" className="group inline-flex items-center gap-4 text-primary font-semibold text-lg">
                   <span className="border-b border-accent group-hover:border-primary transition-all pb-0.5">Explore Our Expertise</span>
                   <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white group-hover:bg-primary transition-colors">
                     <ArrowIcon className="w-3 h-3 group-hover:-rotate-45 transition-transform duration-300" />
                   </div>
-                </a>
+                </Link>
               </motion.div>
 
               <motion.div

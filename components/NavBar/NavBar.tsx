@@ -1,16 +1,28 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowIcon } from '../../utils/icons';
 import { motion, AnimatePresence, useScroll, useMotionValueEvent } from 'framer-motion';
+import Link from 'next/link';
+import Image from 'next/image';
+
+const MotionLink = motion.create(Link);
+
+const navLinks = [
+  { text: "Home", href: "/" },
+  { text: "About Us", href: "/about" },
+  { text: "Services", href: "/services" },
+  { text: "Solutions", href: "/solutions" },
+  { text: "Contact", href: "/contact" },
+];
 
 const NavLink = ({ text, href = "#", hasDropdown = false }: { text: string; href?: string; hasDropdown?: boolean }) => {
   return (
-    <a
+    <Link
       href={href}
       className="text-primary/70 hover:text-primary transition-colors text-[13px] font-bold uppercase tracking-widest flex items-center gap-1.5"
     >
       {text}
       {hasDropdown && <ArrowIcon className="w-2 h-2 rotate-90 opacity-40" />}
-    </a>
+    </Link>
   );
 };
 
@@ -53,9 +65,13 @@ const NavBar = () => {
           href="/"
           className="flex items-center relative z-[10001]"
         >
-          <img
-            src="/images/ledieuinsurance_logo1 (2).png"
+          <Image
+            src="/images/ledieuinsurance_logo.png"
             alt="Le Dieu Insurance"
+            width={160}
+            height={44}
+            priority
+            sizes='160px'
             className={`transition-all duration-500 ${scrolled ? 'h-8 md:h-9' : 'h-10 md:h-11'} w-auto object-contain`}
           />
         </motion.a>
@@ -70,13 +86,7 @@ const NavBar = () => {
             }}
             className="flex items-center gap-10"
           >
-            {[
-              { text: "Home", href: "/" },
-              { text: "About Us", href: "/about" },
-              { text: "Services", href: "/services" },
-              { text: "Solutions", href: "/solutions" },
-              { text: "Contact", href: "/contact" }
-            ].map((link, i) => (
+            {navLinks.map((link, i) => (
               <motion.div
                 key={i}
                 variants={{
@@ -98,12 +108,12 @@ const NavBar = () => {
           transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
           className="hidden md:flex items-center gap-8"
         >
-          <a
-            href="/contact"
+          <Link
+            href="/contact#inquiry-form"
             className="bg-accent text-white px-8 py-3.5 rounded-full text-[11px] font-bold uppercase tracking-[0.15em] hover:bg-accent-hover hover:text-white transition-all duration-300 shadow-lg shadow-primary/5 active:bg-accent active:text-white active:scale-95 active:shadow-none"
           >
             Connect With Us
-          </a>
+          </Link>
         </motion.div>
 
         {/* Mobile Toggle */}
@@ -132,19 +142,13 @@ const NavBar = () => {
           >
             {/* Mobile Menu Header - Spacer to account for the fixed header height */}
             <div className="flex items-center justify-between px-6 py-6 border-b border-gray-50 opacity-0 pointer-events-none">
-              <div className="h-8 md:h-9"></div> {/* Placeholder for logic */}
+              <div className="h-8 md:h-9"></div>
             </div>
 
             <div className="flex-1 overflow-y-auto px-6 py-8 mt-2">
               <div className="flex flex-col gap-2">
-                {[
-                  { text: 'Home', href: '/' },
-                  { text: 'About Us', href: '/about' },
-                  { text: 'Services', href: '/services' },
-                  { text: 'Solutions', href: '/solutions' },
-                  { text: 'Contact', href: '/contact' }
-                ].map((item, index) => (
-                  <motion.a
+                {navLinks.map((item, index) => (
+                  <MotionLink
                     initial={{ opacity: 0, x: -20 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.1 + (index * 0.1), duration: 0.5 }}
@@ -155,11 +159,9 @@ const NavBar = () => {
                   >
                     {item.text}
                     <ArrowIcon className="w-5 h-5 -rotate-45 opacity-20 group-active:opacity-100 group-active:text-accent transition-all" />
-                  </motion.a>
+                  </MotionLink>
                 ))}
               </div>
-
-
             </div>
           </motion.div>
         )}

@@ -9,7 +9,7 @@ const servicesData: ServiceItem[] = [
     title: "Risk Management",
     description: "Systematic identification and evaluation of loss exposures using the most appropriate techniques for treating risks.",
     icon: ShieldCheckIcon,
-    image: "/images/service-risk-new.jpg"
+    image: "/images/Risk-Management-home-pic.jpeg"
   },
   {
     id: 'policy-placement',

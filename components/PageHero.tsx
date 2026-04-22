@@ -43,7 +43,7 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, breadcrumb, backgr
                             transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
                             src={backgroundImage}
                             alt=""
-                            className="w-full h-full object-cover object-center"
+                            className={`w-full h-full object-cover object-center`}
                         />
                     </motion.div>
 
@@ -76,7 +76,7 @@ const PageHero: React.FC<PageHeroProps> = ({ title, subtitle, breadcrumb, backgr
                     </motion.div>
 
                     {/* Title */}
-                    <h1 className="flex flex-wrap gap-x-[0.2em]">
+                    <h1 className="flex flex-wrap gap-x-[0.6em]">
                         {titleWords.map((word, i) => (
                             <span key={i} className="overflow-hidden block">
                                 <motion.span

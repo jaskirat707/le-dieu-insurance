@@ -42,20 +42,12 @@ const faqs: FAQ[] = [
         answer: "It is always important to deal with an insurance broker who is a member of the Insurance Brokers Association of India. This ensures that broker members operate with accuracy, efficiency, and professionalism, as set down in the Code of Conduct to protect you as their client."
     },
     {
-        question: "Can I change my broker at any time?",
-        answer: "Yes, you can change brokers without any risk to your insurance programme. While policies are normally for twelve months, a simple letter of appointment is all that a new broker needs to begin acting on your behalf. However, changing mid-term might incur cancellation charges from the insurer."
-    },
-    {
-        question: "How are insurance brokers paid for their services?",
-        answer: "Commission is the most common form of payment by the insurance company to the broker. This commission covers work including documentation. Sometimes a broker administration charge may apply, which will be noted on the invoice. Some brokers may arrange a fee-for-service model instead."
-    },
-    {
         question: "Isn’t it cheaper to go directly to the insurance company?",
         answer: "Not necessarily. Insurers have to pay for their own administration and advertising costs. Brokers often get more competitive prices because they handle much of the administration for the insurer and place a volume of business, earning cheaper rates which they pass on to you."
     },
     {
         question: "How can I be sure they are not just selling me a product off the shelf?",
-        answer: "Everyone’s insurance needs are different. Brokers negotiate with insurers to adapt policies to your advantage. They want to develop long-term relationships and are ethically bound to find the product best suited to your needs, not necessarily the easiest or highest commission one."
+        answer: "Everyone’s insurance needs are different. Brokers negotiate with insurers to adapt policies to your advantage. They want to develop long-term relationships and are ethically bound to find the product best suited to your needs."
     },
 ];
 

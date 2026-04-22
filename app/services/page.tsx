@@ -1,98 +1,157 @@
 'use client';
 
-import React, { useRef } from 'react';
-import { motion, useScroll, useTransform, useMotionValue, useMotionTemplate } from 'framer-motion';
+import React from 'react';
+import { motion } from 'framer-motion';
 import NavBar from '@/components/NavBar/NavBar';
 import Footer from '@/components/Footer/Footer';
 import CTA from '@/components/CTA/CTA';
 import PageHero from '@/components/PageHero';
-import ScrollProgress from '@/components/ScrollProgress/ScrollProgress';
+import ScrollProgress from '@/components/Services/ScrollProgress/ScrollProgress';
 import SmoothScroll from '@/components/SmoothScroll';
 import PageTransition from '@/components/PageTransition';
+import Image from 'next/image';
 
 const coreServices = [
     {
-        id: "01",
-        title: "Risk Management",
-        subtitle: "Systematic Identification.",
-        description: "Risk management is a systematic, data-driven process for the identification and evaluation of loss exposures faced by your organization. We deploy forensic auditing protocols across your entire operational landscape to uncover hidden vulnerabilities before they escalate into costly incidents. Our methodology ensures the selection and administration of the most appropriate techniques for treating risk, securing your assets against unforeseen volatility.",
-        features: ["Forensic Risk Audits", "Exposure Evaluation", "Loss Treatment Strategy"],
-        stat: { value: "360°", label: "Exposure Mapping" },
-        image: "/images/service-risk-engineering.png"
-    },
-    {
-        id: "02",
-        title: "Policy Placement",
-        subtitle: "Precision Placement.",
-        description: "Policy Placement is a rigorous, analytical process involving detailed risk profiling, policy wording analysis, and gap identification. We leverage two decades of deep market relationships to conduct competitive RFQs across 21+ insurers, ensuring optimum value. Every quote undergoes meticulous technical evaluation, allowing us to negotiate superior coverage terms, rationalize your portfolio, and eliminate redundancies for maximum cost-efficiency.",
-        features: ["Risk Profiling", "Portfolio Rationalization", "Competitive Bidding"],
-        stat: { value: "21+", label: "Insurer Partners" },
-        image: "/images/service-strategic-placement.png"
-    },
-    {
-        id: "03",
-        title: "Investment Strategy",
-        subtitle: "Post-Placement Vigilance.",
-        description: "Our engagement begins once your policy is scrutinized and approved — not where others end. We act as your dedicated post-placement guardians, assisting in complex claims management, handling endorsements, and tracking renewals with military precision. This continuous oversight ensures that your coverage evolves in lockstep with your business growth, maintaining distinct relevance and maximum protection year after year.",
-        features: ["Claims Assistance", "Endorsement Management", "Renewal Tracking"],
-        stat: { value: "100%", label: "Renewal Oversight" },
-        image: "/images/service-claims-advocacy.png"
-    },
-    {
-        id: "04",
-        title: "Specialized Services",
-        subtitle: "Beyond Standard Coverage.",
-        description: "We offer a suite of comprehensive specialized services including Energy Audits, Safety Reviews, and Process Audits, along with expert Claim Consultancy. These detailed technical assessments are engineered to optimize your industrial operations, ensure full regulatory compliance, and support efficient claim management. Our specialized team brings deep domain expertise to identify and mitigate risks that standard policies often overlook.",
-        features: ["Energy Audits", "Safety Reviews", "Claim Consultancy"],
-        stat: { value: "5x", label: "Audit Depth" },
-        image: "/images/service-risk-new.jpg"
-    },
-    {
-        id: "05",
-        title: "Industry Domain Expertise",
-        subtitle: "Sector-Deep Knowledge.",
-        description: "We bring comprehensive insurance coverage spanning Fire, Earthquake, MBD, LOP, Burglary, Money, Fidelity, Transit, and Marine lines. Our deep domain expertise across heavy industries, infrastructure, energy, healthcare, and hospitality means we understand the unique nuances defining your sector. We deliver bespoke coverage architectures precisely calibrated to your specific business risks, ensuring no exposure is left unguarded.",
-        features: ["Multi-Line Coverage", "Sector Specialization", "Domain Risk Mapping"],
-        stat: { value: "15+", label: "Coverage Lines" },
-        image: "/images/service-business.png"
-    },
-    {
-        id: "06",
-        title: "Insurance Broker Services",
-        subtitle: "IRDA-Licensed Excellence.",
-        description: "LeDieu Insurance is IRDA-licensed, offering tailored insurance solutions backed by expert risk assessment and claims support. As a licensed broker, we operate with the highest regulatory standards while maintaining the agility to customize solutions for every client. Our brokerage framework combines institutional credibility with personalized service, ensuring every policy placed reflects the best interest of your organization.",
-        features: ["IRDA Licensed", "Risk Consultancy", "Tailored Solutions"],
-        stat: { value: "20+", label: "Years Licensed" },
-        image: "/images/service-strategic-placement.png"
-    },
-    {
-        id: "07",
-        title: "Risk Management — Loss Prevention",
-        subtitle: "Proactive Defense.",
-        description: "Post-privatization, India general insurance moved to free pricing through detariffing, allowing insurers to price by risk. Brokers play key roles in this evolved landscape, bridging technical expertise with market access. Our loss prevention protocols are specifically engineered to reduce claim frequency and severity, transforming your risk profile from reactive to proactive.",
-        features: ["Loss Prevention Audits", "Risk Scoring", "Premium Optimization"],
-        stat: { value: "40%", label: "Claim Reduction" },
-        image: "/images/service-risk-engineering.png"
-    },
-    {
-        id: "08",
-        title: "Insurance Solutions",
-        subtitle: "End-to-End Framework.",
-        description: "Our Insurance Solutions encompass Engineering, Trade, Marine, Employee Benefits, Property and Casualty covers including CAR, MBD, Health, Credit, Marine, and much beyond. We deliver a comprehensive support framework that extends from initial risk assessment through policy servicing and claims resolution. Every solution is architected to provide seamless protection across entire operations.",
-        features: ["Engineering & Trade", "Employee Benefits", "Property & Casualty"],
-        stat: { value: "₹500Cr+", label: "Claims Settled" },
-        image: "/images/service-claims-advocacy.png"
-    },
+    id: "01",
+    title: "Risk Management & Audits",
+    subtitle: "Systematic Identification",
+    description:
+      "We follow a structured, data-led approach to identify, evaluate, and prioritize risks across industrial operations. Through forensic audits and detailed exposure mapping, we uncover hidden vulnerabilities early and define clear strategies to minimize potential losses.",
+    features: [
+      "Forensic Risk Audits",
+      "Exposure Evaluation",
+      "Loss Treatment Strategy",
+    ],
+    stat: { value: "360°", label: "Exposure Mapping" },
+    image: "/images/RiskManagement.jpg.jpeg",
+  },
+  {
+    id: "02",
+    title: "Policy Placement & Optimization",
+    subtitle: "Precision Placement",
+    description:
+      "Our placement process is driven by technical analysis and strong market relationships built over two decades. We conduct competitive evaluations across 21+ insurers, ensuring every policy is aligned, optimized, and free from coverage gaps through detailed wording analysis and gap identification.",
+    features: [
+      "Risk Profiling",
+      "Policy Wording Analysis & Gap Identification",
+      "Competitive Bidding (21+ Insurers)",
+      "Portfolio Rationalization",
+    ],
+    stat: { value: "21+", label: "Insurers" },
+    image: "/images/Policy.jpeg",
+  },
+  {
+    id: "03",
+    title: "Claims & Policy Lifecycle Management",
+    subtitle: "Post-Placement Vigilance",
+    description:
+      "Our role continues well beyond policy placement. We actively manage claims, endorsements, and renewals to ensure your coverage remains aligned with evolving operational risks and business scale.",
+    features: [
+      "Claims Assistance",
+      "Endorsement Management",
+      "Renewal Tracking",
+    ],
+    stat: { value: "100%", label: "Lifecycle Oversight" },
+    image: "/images/service-claims.jpeg",
+  },
+  {
+    id: "04",
+    title: "Loss Prevention & Risk Improvement",
+    subtitle: "Proactive Defense",
+    description:
+      "We help shift your risk approach from reactive to proactive. Through structured loss prevention protocols and risk scoring systems, we reduce claim frequency, improve insurability, and optimize premium outcomes.",
+    features: [
+      "Loss Prevention Audits",
+      "Risk Scoring",
+      "Premium Optimization",
+    ],
+    stat: { value: "40%", label: "Claim Reduction" },
+    image: "/images/service-risk-engineering.png",
+  },
+  {
+    id: "05",
+    title: "Specialized Risk Services",
+    subtitle: "Beyond Standard Coverage",
+    description:
+      "Our specialized assessments address operational and compliance risks that standard policies often overlook. These services are designed for industrial environments where safety, efficiency, and claim readiness are critical.",
+    features: [
+      "Energy Audits",
+      "Safety Reviews",
+      "Process Audits",
+      "Claim Consultancy",
+    ],
+    stat: { value: "5x", label: "Audit Depth" },
+    image: "/images/serice-risk.jpeg",
+  },
+   {
+    id: "06",
+    title: "Industry Domain Expertise",
+    subtitle: "Sector-Deep Knowledge",
+    description:
+      "With experience across heavy industries, infrastructure, energy, healthcare, and hospitality, we understand the operational nuances that define sector-specific risks. This enables precise risk mapping and tailored coverage structuring.",
+    features: [
+      "Domain Risk Mapping",
+      "Sector Specialization",
+      "Multi-Line Coverage Structuring",
+    ],
+    stat: { value: "15+", label: "Industries" },
+    image: "/images/service-business.png",
+  },
+   {
+    id: "07",
+    title: "From Policy To Claims",
+    subtitle: "End-to-End Framework",
+    description:
+      "We offer comprehensive insurance solutions spanning engineering, property, marine, liability, and employee benefits. Each solution is designed to deliver seamless protection across the full industrial risk lifecycle.",
+    features: [
+      "Engineering & Trade Covers",
+      "Property & Casualty",
+      "Marine & Transit",
+      "Employee Benefits",
+    ],
+    stat: { value: "₹500Cr+", label: "Coverage Scope" },
+    image: "/images/service-claims-advocacy.png",
+  },
+  {
+    id: "08",
+    title: "Insurance Broker Services",
+    subtitle: "IRDAI-Regulated Advisory",
+    description:
+      "As an IRDAI-licensed broker, we combine regulatory strength with practical advisory. Our approach ensures every solution is tailored, compliant, and aligned with the best interests of your organization.",
+    features: [
+      "IRDAI Licensed",
+      "Risk Consultancy",
+      "Tailored Insurance Structuring",
+    ],
+    stat: { value: "20+", label: "Years Experience" },
+    image: "/images/service-strategic-placement.png",
+  },
 ];
 
-const Card = ({ card, index }: any) => {
+const Card = React.memo(({ card, index }: any) => {
     const isEven = index % 2 === 0;
+    const isFirst = index === 0;
 
     return (
         <div className={`flex flex-col ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-10 lg:gap-20 w-full max-w-7xl mx-auto py-12 lg:py-20 border-b border-gray-200 last:border-0`}>
             {/* Image section */}
             <div className="w-full lg:w-1/2 rounded-[2rem] overflow-hidden aspect-video lg:aspect-[4/3] bg-gray-100 shadow-sm relative">
-                <img src={card.image} alt={card.title} className="w-full h-full object-cover object-center" />
+                <Image
+                    src={card.image}
+                    alt={card.title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    priority={isFirst}
+                    loading={isFirst ? undefined : "lazy"}
+                    className={`object-cover ${
+                        card.title === "Risk Management & Audits"
+                        ? "object-[80%_center] max-[720px]:object-[101%_center]"
+                        : card.title === "Claims & Policy Lifecycle Management"
+                        ? "object-[80%_center]"
+                        : "object-center"
+                    }`}
+                />
             </div>
 
             {/* Text section */}
@@ -117,7 +176,9 @@ const Card = ({ card, index }: any) => {
             </div>
         </div>
     )
-}
+})
+
+Card.displayName = 'Card';
 
 export default function ServicesPage() {
     return (
@@ -131,7 +192,7 @@ export default function ServicesPage() {
                         title="Expertise"
                         subtitle="De-risking the future for India's industrial giants through precision engineering and strategic transfer."
                         breadcrumb="Services"
-                        backgroundImage="/images/service-risk-new.jpg"
+                        backgroundImage="/images/service-top2.jpeg"
                     />
 
                     {/* Services Cards Section */}
@@ -161,7 +222,7 @@ export default function ServicesPage() {
                         </div>
                         <div className="container mx-auto px-6 md:px-12 flex flex-col w-full mb-12">
                             {coreServices.map((service, i) => (
-                                <Card key={i} index={i} card={service} />
+                                <Card key={service.id} index={i} card={service} />
                             ))}
                         </div>
                     </div>

@@ -108,21 +108,6 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, index }) => {
               {service.description}
             </p>
           </motion.div>
-
-          <div className="pt-2 md:pt-6">
-            <a href="/solutions" className="inline-block">
-              <motion.span
-                variants={{
-                  initial: { color: '#ffffff', borderColor: '#ffffff' },
-                  active: { color: '#ffffff', borderColor: '#ffffff' }
-                }}
-                className="text-xs font-bold uppercase tracking-widest border-b pb-1 transition-all duration-500"
-              >
-                Explore Solution
-              </motion.span>
-            </a>
-          </div>
-
         </div>
       </div>
     </motion.div>

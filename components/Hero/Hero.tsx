@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowIcon } from '../../utils/icons';
 import { motion, AnimatePresence } from 'framer-motion';
+import Link from "next/link";
+import Image from 'next/image';
 
 const heroImages = [
   "/images/high-voltage-power-line-across-dnieper-river-khortytsia-island-zaporizhia-ukraine.jpg",
@@ -8,13 +10,15 @@ const heroImages = [
   "/images/WhatsApp Image 2026-02-17 at 18.04.11.jpeg"
 ];
 
+const EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+
 const Hero = () => {
   const [currentImage, setCurrentImage] = useState(0);
 
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentImage((prev) => (prev + 1) % heroImages.length);
-    }, 5000); // Change image every 5 seconds
+    }, 5000);
     return () => clearInterval(timer);
   }, []);
 
@@ -22,10 +26,7 @@ const Hero = () => {
     hidden: { y: "100%" },
     visible: {
       y: 0,
-      transition: {
-        duration: 1.2,
-        ease: [0.16, 1, 0.3, 1] as any
-      }
+      transition: { duration: 1.2, ease: EASE }
     }
   };
 
@@ -36,7 +37,7 @@ const Hero = () => {
       transition: {
         staggerChildren: 0.12,
         delayChildren: 0.1,
-        ease: [0.16, 1, 0.3, 1] as any
+        ease: EASE
       }
     }
   };
@@ -44,45 +45,47 @@ const Hero = () => {
   return (
     <section className="relative h-[80vh] min-h-[600px] md:h-screen md:min-h-[700px] w-full overflow-hidden font-sans bg-primary">
 
-      {/* Premium Background Slider */}
-      <div className="absolute inset-0 z-0">
-        {/* Static base layer — always shows current image to prevent any flash */}
-        <div className="absolute inset-0 w-full h-full">
-          <img
-            src={heroImages[currentImage]}
-            alt=""
-            className="w-full h-full object-cover object-center"
-          />
-        </div>
+      {/* Preload all hero images (hidden) */}
+      <div className="hidden">
+        {heroImages.slice(1).map((src, i) => (
+          <div key={i} className="relative w-full h-full">
+            <Image src={src} alt="" fill priority sizes="100vw" />
+          </div>
+        ))}
+      </div>
 
-        {/* Crossfade layer — new image fades in on top */}
+      {/* Background Slider — single image layer with crossfade */}
+      <div className="absolute inset-0 z-0">
         <AnimatePresence>
           <motion.div
             key={currentImage}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1, scale: 1.08 }}
+            exit={{ opacity: 0 }}
             transition={{
-              opacity: { duration: 1.8, ease: [0.16, 1, 0.3, 1] as any },
+              opacity: { duration: 1.8, ease: EASE },
               scale: { duration: 10, ease: "linear" }
             }}
             className="absolute inset-0 w-full h-full"
           >
-            <img
+            <Image
               src={heroImages[currentImage]}
               alt="Background"
-              className="w-full h-full object-cover object-center"
+              fill
+              sizes="100vw"
+              priority={currentImage === 0}
+              className="object-cover object-center"
             />
           </motion.div>
         </AnimatePresence>
 
-        {/* Premium Overlays - Balanced dark gradients for text readability */}
+        {/* Overlays */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black/80 z-10" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-transparent to-transparent z-10" />
       </div>
 
       <div className="container mx-auto px-6 md:px-12 relative z-20 h-full flex items-center">
         <div className="w-full pt-32 md:pt-20 pb-16 md:pb-0">
-
 
           {/* Left Content */}
           <motion.div
@@ -116,7 +119,7 @@ const Hero = () => {
 
             <div className="overflow-hidden mb-5 md:mb-8">
               <motion.p
-                variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { duration: 1, ease: [0.16, 1, 0.3, 1] as any } } }}
+                variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { duration: 1, ease: EASE } } }}
                 className="text-white/80 text-lg md:text-xl leading-relaxed max-w-xl font-medium"
               >
                 Your Trusted Partner for finding the right insurance solutions.
@@ -127,12 +130,11 @@ const Hero = () => {
               variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, delay: 0.7 } } }}
               className="flex flex-wrap items-center gap-4 md:gap-6"
             >
-              <a href="/about" className="h-14 px-8 bg-accent text-white rounded-full font-semibold text-lg hover:bg-accent-hover active:scale-95 transition-all flex items-center gap-2 hover:scale-105 transform duration-300">
+              <Link href="/about" className="h-14 px-8 bg-accent text-white rounded-full font-semibold text-lg hover:bg-accent-hover active:scale-95 transition-all flex items-center gap-2 hover:scale-105 transform duration-300">
                 Learn More <ArrowIcon className="w-4 h-4" />
-              </a>
+              </Link>
             </motion.div>
           </motion.div>
-
 
         </div>
       </div>

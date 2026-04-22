@@ -10,7 +10,7 @@ import Team from '@/components/Team/Team';
 import Testimonials from '@/components/Testimonials/Testimonials';
 import CTA from '@/components/CTA/CTA';
 import Footer from '@/components/Footer/Footer';
-import ScrollProgress from '@/components/ScrollProgress/ScrollProgress';
+import ScrollProgress from '@/components/Services/ScrollProgress/ScrollProgress';
 import SmoothScroll from '@/components/SmoothScroll';
 import PageTransition from '@/components/PageTransition';
 

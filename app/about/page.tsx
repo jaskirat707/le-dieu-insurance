@@ -61,7 +61,7 @@ import NavBar from '@/components/NavBar/NavBar';
 import Footer from '@/components/Footer/Footer';
 import CTA from '@/components/CTA/CTA';
 import PageHero from '@/components/PageHero';
-import ScrollProgress from '@/components/ScrollProgress/ScrollProgress';
+import ScrollProgress from '@/components/Services/ScrollProgress/ScrollProgress';
 import SmoothScroll from '@/components/SmoothScroll';
 import FAQ from '@/components/FAQ/FAQ';
 import PageTransition from '@/components/PageTransition';
@@ -87,7 +87,7 @@ const values = [
     {
         icon: <IntegrityIcon />,
         title: "Unwavering Integrity",
-        description: "We operate with radical transparency. Your best interest is our only interest — commission never dictates our counsel.",
+        description: "We operate with transparency, fairness, and strong ethical standards. Every recommendation is guided by regulatory compliance and a clear understanding of your risk priorities.",
         color: "rgba(56, 74, 141, 0.15)",
         gridClass: "lg:col-span-2"
     },
@@ -146,7 +146,7 @@ export default function AboutPage() {
                         title="About Le Dieu"
                         subtitle="Architecting resilience for India's most ambitious enterprises since 2003."
                         breadcrumb="About Us"
-                        backgroundImage="/images/about-team.png"
+                        backgroundImage="/images/AboutTop.jpeg "
                     />
 
                     {/* Strategic Vision Section */}
@@ -180,7 +180,7 @@ export default function AboutPage() {
                                     </div>
 
                                     <motion.p variants={fadeUpVariants} className="text-gray-500 text-base md:text-lg leading-relaxed max-w-lg mb-8 font-medium border-l-2 border-primary/20 pl-6">
-                                        <strong className="text-primary font-extrabold">Le Dieu Insurance Brokers</strong> is not just an intermediary; we are your strategic risk partners. Licensed by IRDA since 2003, we bridge the gap between complex enterprise risks and optimal financial protection.
+                                        <strong className="text-primary font-extrabold">Le Dieu Insurance Brokers</strong> is not just an intermediary; we are your strategic risk partners. Licensed by IRDAI since 2003, we bridge the gap between complex enterprise risks and optimal financial protection.
                                     </motion.p>
 
                                     <motion.div variants={fadeUpVariants}>
